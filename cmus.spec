@@ -6,9 +6,9 @@
 
 Summary:	A powerful ncurses-based music player
 Name:	cmus
-Version:		2.13.0
-Release:		1
-License:		GPL-2.0-or-later
+Version:	2.13.1
+Release:	1
+License:	GPL-2.0-or-later
 Group:	Sound
 Url:		https://cmus.github.io/
 %if %{gitdate}
